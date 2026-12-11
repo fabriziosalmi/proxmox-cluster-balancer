@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: "If you use proxmox-cluster-balancer in research, benchmarks, or production documentation, please cite it as below."
+title: "proxmox-cluster-balancer"
+abstract: "Balance, scale, migrate your LXC fleet across your Proxmox nodes"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/proxmox-cluster-balancer"
+url: "https://github.com/fabriziosalmi/proxmox-cluster-balancer"
+license: "MIT"
+version: "1.0.0"
+date-released: "2025-09-04"
+keywords:
+  - "autoscale"
+  - "balancer"
+  - "cluster"
+  - "proxmox"
+  - "proxmox-cluster"
+  - "python"
+  - "virtualization"
+  - "infrastructure"
+  - "self-hosted"
+  - "open-source"
